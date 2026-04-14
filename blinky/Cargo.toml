@@ -15,4 +15,4 @@ rp-pico = { workspace = true }
 
 ws2812-pio = "0.7.0"
 smart-leds = "0.3.0"
-rand = { version = "0.8.5", default-features = false, features = ["small_rng"] }
+rand = { version = "0.9.3", default-features = false, features = ["small_rng"] }
